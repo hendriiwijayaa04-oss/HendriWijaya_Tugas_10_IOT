@@ -1,0 +1,63 @@
+[
+    {
+        "id": "ui_switch_relay_proyek",
+        "type": "ui_switch",
+        "z": "tab_proyek_iot",
+        "name": "Kontrol Relay",
+        "label": "Relay (GPIO 26)",
+        "tooltip": "ON/OFF Relay",
+        "group": "grp_kontrol_proyek",
+        "order": 1,
+        "width": "6",
+        "height": "1",
+        "passthru": false,
+        "decouple": "false",
+        "topic": "iot/2410010582/aktuator/relay",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 160,
+        "y": 180,
+        "wires": [
+            [
+                "mqtt_out_aktuator"
+            ]
+        ]
+    },
+    {
+        "id": "grp_kontrol_proyek",
+        "type": "ui_group",
+        "name": "Kontrol Aktuator",
+        "tab": "tab_dashboard_proyek",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "tab_dashboard_proyek",
+        "type": "ui_tab",
+        "name": "Proyek Mini IoT",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "5858b355dab0e3d4",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]

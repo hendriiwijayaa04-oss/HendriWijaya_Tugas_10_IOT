@@ -3,8 +3,8 @@
 Proyek ini merupakan implementasi sistem kontrol jarak jauh dan monitoring berbasis protokol **MQTT** dan **Node-RED Dashboard** menggunakan simulasi perangkat berbasis Python dan broker Mosquitto lokal.
 
 ## Identitas Mahasiswa
-* **Nama:** Jody Setiawan
-* **NIM:** 2410010177
+* **Nama:** Hendri Wijaya
+* **NIM:** 2410010582
 * **Kelas:** 5D REG BJM
 * **Mata Kuliah:** Pemrograman Internet of Things
 
